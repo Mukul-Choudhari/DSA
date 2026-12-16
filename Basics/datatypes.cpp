@@ -22,6 +22,5 @@ int main(){
     double e = 2.35;
     cout<<e<<endl;
     cout<<sizeof(e)<<endl;
-    
     return 0;
 }
