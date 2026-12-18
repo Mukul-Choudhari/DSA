@@ -1,5 +1,5 @@
 /*
-Print pattern:
+Print pattern1:
 ***
 ***
 ***
