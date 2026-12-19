@@ -16,7 +16,7 @@ int main(){
     while(i<=n){
         int j=1;
         while(j<=n){
-            cout<<j;
+            cout<<j<<" ";
             j=j+1;
         }
         cout<<endl;  //for a new line
